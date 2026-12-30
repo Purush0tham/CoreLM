@@ -1,7 +1,7 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
 import { BrowserRouter, NavLink, Route, Routes } from "react-router-dom";
-import { Activity, Cpu, MessageSquare, Network, SlidersHorizontal } from "lucide-react";
+import { Activity, Code2, Cpu, MessageSquare, Network, SlidersHorizontal } from "lucide-react";
 import Chat from "./pages/Chat";
 import Office from "./pages/Office";
 import Tune from "./pages/Tune";
@@ -39,6 +39,15 @@ function Shell() {
             </NavLink>
           ))}
         </nav>
+        <a
+          href="https://github.com/Purush0tham/CoreLM"
+          target="_blank"
+          rel="noreferrer"
+          title="CoreLM by M J Purushotham Gowda, AGPL-3.0"
+          className="ml-auto flex shrink-0 items-center gap-1.5 text-sm text-mute hover:text-ink"
+        >
+          <Code2 size={15} /> <span className="sr-only sm:not-sr-only">Source code</span>
+        </a>
       </header>
       <main className="min-h-0 flex-1 overflow-y-auto">
         <Routes>

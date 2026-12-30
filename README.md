@@ -181,6 +181,23 @@ Run the tests with `.venv\Scripts\python -m pytest server\tests`.
 
 Other devices on the network can only read status, chat and use voice; everything else answers only on the PC itself.
 
+## Licence and credit
+
+Copyright (C) 2026 M J Purushotham Gowda
+
+CoreLM is free software under the [GNU Affero General Public License v3.0](LICENSE), without any warranty. In short
+(the licence text is what counts):
+
+- You may use, study, change and share it, including at work.
+- Keep the copyright and licence notices.
+- If you share a changed version, or let others use one over a network, offer them its source code under the same
+  licence. The *Source code* link in the app is there for this: point it at your version.
+
+**Credit:** "Based on CoreLM by M J Purushotham Gowda, https://github.com/Purush0tham/CoreLM".
+
+**Contributing:** open an issue to discuss an idea first, then send a pull request. Contributions are accepted under
+the same licence.
+
 ## Licences of downloaded assets
 
 llama.cpp (MIT), Qwen3.5 GGUFs from unsloth (Apache-2.0), ARC (CC-BY-SA-4.0), faster-whisper small.en (MIT).
